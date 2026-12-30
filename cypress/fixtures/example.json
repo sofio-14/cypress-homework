@@ -1,0 +1,28 @@
+
+{
+  "correctCreds": {
+  "url":"https://automationexercise.com/",
+  "name": "sofi",
+  "email": "sofiotest18@gmail.com",
+  "password": "Test123!!",
+  "day":"14",
+  "month":"June",
+  "year":"2002",
+  "firstName":"sofi",
+  "lastName":"dokhnadze",
+  "address":"Chavchavadze7",
+  "country":"Canada",
+  "state":"georgia",
+  "city":"Tbilisi",
+  "zipCode":"0102",
+  "mobileNumber":"511112233",
+  "company": "Test",
+  "address2": "Apartment 88"
+},
+
+  "incorrectCreds": {
+  "name": "sofi",
+  "email": "sofiotest55@gmail.com",
+  "password": "Test1235555!!"
+}
+}
